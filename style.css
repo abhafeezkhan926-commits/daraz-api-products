@@ -1,0 +1,163 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial;
+}
+
+.navigations{
+	background:#f85606;
+	padding:10px;
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	color:white;
+
+}
+
+.login{
+	color: white;
+	text-decoration: none;
+}
+.signIn{
+	color: white;
+	text-decoration: none;
+}
+
+.search-bar{
+	display:flex;
+	flex:1;
+	margin:0 20px;
+}
+
+.search-bar input{
+	width:100%;
+	padding:8px;
+}
+
+.main-container {
+  display: flex;
+  justify-content:center;
+  padding: 20px 40px;
+  background-color: #f9f9f9;
+}
+
+/* Banner */
+.banner img {
+  width: 900px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 300px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.app-box {
+  text-align: center;
+}
+
+.app-logo {
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.download-btn {
+  background-color: #f85606;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background-color: #e04f00;
+}
+.store-buttons{
+  display: flex;
+  justify-content: center;
+}
+.store-buttons img{
+  height: 80px;
+  margin:0px 5px ;
+  cursor: pointer;
+}
+
+/* Flash Sale Section */
+.flash {
+  text-align: center;
+  background-color: #fff;
+  padding: 20px 0;
+}
+
+.flash-banner img {
+  width: 90%;
+  max-width: 1200px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.sort-buttons{
+	display:flex;
+	gap:10px;
+	margin:15px 0;
+	flex-wrap:wrap;
+}
+
+.sort-buttons button{
+	padding:8px 12px;
+	background:#ff6600;
+	border:none;
+	color:white;
+	cursor:pointer;
+	border-radius:5px;
+}
+
+.just-section{
+	width:90%;
+	margin:auto;
+	padding:20px;
+}
+
+.just-products{
+	display:grid;
+	grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+	gap:15px;
+}
+
+/* CARD SAME UI */
+.just-product{
+	background:#fff;
+	padding:10px;
+	border-radius:8px;
+	box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.just-img{
+	width:100%;
+	height:150px;
+	object-fit:cover;
+}
+
+.just-name{
+	font-size:14px;
+	margin:8px 0;
+	height:35px;
+	overflow:hidden;
+}
+
+.just-price{
+	color:#ff6600;
+	font-weight:bold;
+}
+
+
+

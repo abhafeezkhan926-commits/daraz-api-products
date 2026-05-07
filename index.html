@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Daraz Style Page</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="header-parent">
+	<nav class="navigations">
+		<div class="logo">
+			<img src="https://lzd-img-global.slatic.net/us/domino/3b870cb043c7f8a9741cbf66329e294e.png" />
+		</div>
+
+		<div class="search-bar">
+			<input type="text" placeholder="Search in Daraz" />
+			<button>🔍</button>
+		</div>
+
+		<div class="nav-links">
+			<a href="#" class="login">LOGIN</a>
+			<a href="#" class="signIn">SIGN UP</a>
+			<span>🛒</span>
+		</div>
+	</nav>
+</header>
+
+		<div class="main-container">
+			<div class="banner">
+				<img
+					src="https://img.lazcdn.com/us/domino/fe031a99-4b4d-4028-879f-b5ee3dc9bd68_PK-1976-688.jpg_2200x2200q80.jpg_.avif"
+					alt="Daraz Banner"
+				/>
+			</div>
+
+			<div class="app-box">
+				<img
+					src="https://img.lazcdn.com/us/domino/1ee015d6a5c62fd0339c88c657c1c183.jpg_120x120q80.jpg_.avif"
+					alt="App Logo"
+					class="app-logo"
+				/>
+				<h3>TRY DARAZ APP</h3>
+				<p>⭐ 4.8 Rated</p>
+				<button class="download-btn">Download the App Now</button>
+				<p>Free Shipping<br />Exclusive Vouchers</p>
+				<div class="store-buttons">
+					<img
+						src="https://img.drz.lazcdn.com/g/tps/imgextra/i2/O1CN01jHjmpl1pxcRVgFrYS_!!6000000005427-0-tps-150-150.jpg_360x360q80.jpg_.avif"
+						alt=""
+					/>
+					<img
+						src="https://img.freepik.com/premium-vector/available-app-store-get-it-google-play-buttons-go-app-stores-white-background-logotype-logo-ios-android-applications-download-install-user-editorial_661108-8070.jpg?semt=ais_hybrid&w=740&q=80"
+						alt=""
+					/>
+				</div>
+			</div>
+		</div>
+
+		<section class="flash">
+			<div class="flash-banner">
+				<img
+					src="https://img.lazcdn.com/us/domino/06925eba-4575-457a-80b1-828443649658_PK-1188-140.gif_2200x2200q80.gif_.webp"
+					alt="Flash Sale Banner"
+				/>
+			</div>
+		</section>
+
+<!-- JUST FOR YOU -->
+<section class="just-section">
+	<h2 class="just-title">Just For You</h2>
+
+	<!-- ONLY PRICE SORT BUTTONS -->
+	<div class="sort-buttons">
+		<button onclick="sortByPriceAsc()">Price Low → High</button>
+		<button onclick="sortByPriceDesc()">Price High → Low</button>
+	</div>
+
+	<div class="just-products" id="products"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
